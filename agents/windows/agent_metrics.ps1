@@ -5,8 +5,8 @@
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$apiUrl = "http://IP_INTERNO_AQUI:8000/agents/metrics"
-$apiKey = "SUA_API_KEY_AQUI"
+$apiUrl = "http://192.168.1.26:8000/agents/metrics"
+$apiKey = "***REMOVED***"
 
 $hostname = $env:COMPUTERNAME
 $instance = $hostname.ToLower()
