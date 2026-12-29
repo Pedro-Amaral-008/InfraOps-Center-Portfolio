@@ -5,7 +5,7 @@ BACKUP_DIR="/mnt/data/infraops/backups/postgres"
 ARQUIVO="infraops_db_${DATA}.sql.gz"
 CAMINHO_LOCAL="${BACKUP_DIR}/${ARQUIVO}"
 API_URL="http://localhost:8000"
-BACKUP_API_KEY="***REMOVED***"
+BACKUP_API_KEY="TROCAR_PELA_SUA_API_KEY"
 STATUS="Success"
 
 echo "=== Iniciando backup do PostgreSQL - ${DATA} ==="

@@ -1,7 +1,7 @@
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $apiUrl = "http://192.168.1.26:8000"
-$apiKey = "***REMOVED***"
+$apiKey = "TROCAR_PELA_SUA_API_KEY"
 $telegramChatId = "-1003927527414"
 
 $fluigIP = "10.10.0.5"
